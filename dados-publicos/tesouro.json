@@ -1,410 +1,410 @@
 {
- "data": "2026-12-23",
+ "data": "2026-12-28",
  "titulos": [
   {
    "nome": "Tesouro Educa+ 2026",
    "tipo": "Tesouro Educa+",
    "vencimento": "2030-12-15",
-   "preco": 3369.1,
-   "taxa": 6.91
+   "preco": 3376.69,
+   "taxa": 6.87
   },
   {
    "nome": "Tesouro Educa+ 2027",
    "tipo": "Tesouro Educa+",
    "vencimento": "2031-12-15",
-   "preco": 4067.25,
-   "taxa": 7.06
+   "preco": 4077.12,
+   "taxa": 7.02
   },
   {
    "nome": "Tesouro Educa+ 2028",
    "tipo": "Tesouro Educa+",
    "vencimento": "2032-12-15",
-   "preco": 3776.85,
-   "taxa": 7.26
+   "preco": 3786.28,
+   "taxa": 7.23
   },
   {
    "nome": "Tesouro Educa+ 2029",
    "tipo": "Tesouro Educa+",
    "vencimento": "2033-12-15",
-   "preco": 3507.05,
-   "taxa": 7.37
+   "preco": 3516.81,
+   "taxa": 7.34
   },
   {
    "nome": "Tesouro Educa+ 2030",
    "tipo": "Tesouro Educa+",
    "vencimento": "2034-12-15",
-   "preco": 3255.8,
-   "taxa": 7.44
+   "preco": 3265.78,
+   "taxa": 7.41
   },
   {
    "nome": "Tesouro Educa+ 2031",
    "tipo": "Tesouro Educa+",
    "vencimento": "2035-12-15",
-   "preco": 3024.11,
-   "taxa": 7.48
+   "preco": 3032.45,
+   "taxa": 7.46
   },
   {
    "nome": "Tesouro Educa+ 2032",
    "tipo": "Tesouro Educa+",
    "vencimento": "2036-12-15",
-   "preco": 2812.79,
+   "preco": 2817.23,
    "taxa": 7.49
   },
   {
    "nome": "Tesouro Educa+ 2033",
    "tipo": "Tesouro Educa+",
    "vencimento": "2037-12-15",
-   "preco": 2617.95,
-   "taxa": 7.49
+   "preco": 2620.06,
+   "taxa": 7.5
   },
   {
    "nome": "Tesouro Educa+ 2034",
    "tipo": "Tesouro Educa+",
    "vencimento": "2038-12-15",
-   "preco": 2443.39,
-   "taxa": 7.46
+   "preco": 2440.9,
+   "taxa": 7.49
   },
   {
    "nome": "Tesouro Educa+ 2035",
    "tipo": "Tesouro Educa+",
    "vencimento": "2039-12-15",
-   "preco": 2279.5,
-   "taxa": 7.44
+   "preco": 2276.53,
+   "taxa": 7.47
   },
   {
    "nome": "Tesouro Educa+ 2036",
    "tipo": "Tesouro Educa+",
    "vencimento": "2040-12-15",
-   "preco": 2129.14,
-   "taxa": 7.41
+   "preco": 2123.54,
+   "taxa": 7.45
   },
   {
    "nome": "Tesouro Educa+ 2037",
    "tipo": "Tesouro Educa+",
    "vencimento": "2041-12-15",
-   "preco": 1989.73,
-   "taxa": 7.38
+   "preco": 1983.75,
+   "taxa": 7.42
   },
   {
    "nome": "Tesouro Educa+ 2038",
    "tipo": "Tesouro Educa+",
    "vencimento": "2042-12-15",
-   "preco": 1860.51,
-   "taxa": 7.35
+   "preco": 1851.94,
+   "taxa": 7.4
   },
   {
    "nome": "Tesouro Educa+ 2039",
    "tipo": "Tesouro Educa+",
    "vencimento": "2043-12-15",
-   "preco": 1738.18,
-   "taxa": 7.33
+   "preco": 1731.66,
+   "taxa": 7.37
   },
   {
    "nome": "Tesouro Educa+ 2040",
    "tipo": "Tesouro Educa+",
    "vencimento": "2044-12-15",
-   "preco": 1624.62,
-   "taxa": 7.31
+   "preco": 1615.63,
+   "taxa": 7.36
   },
   {
    "nome": "Tesouro Educa+ 2041",
    "tipo": "Tesouro Educa+",
    "vencimento": "2045-12-15",
-   "preco": 1516.86,
-   "taxa": 7.3
+   "preco": 1507.76,
+   "taxa": 7.35
   },
   {
    "nome": "Tesouro Educa+ 2042",
    "tipo": "Tesouro Educa+",
    "vencimento": "2046-12-15",
-   "preco": 1416.6,
-   "taxa": 7.29
+   "preco": 1407.45,
+   "taxa": 7.34
   },
   {
    "nome": "Tesouro Educa+ 2043",
    "tipo": "Tesouro Educa+",
    "vencimento": "2047-12-15",
-   "preco": 1323.32,
-   "taxa": 7.28
+   "preco": 1311.93,
+   "taxa": 7.34
   },
   {
    "nome": "Tesouro Educa+ 2044",
    "tipo": "Tesouro Educa+",
    "vencimento": "2048-12-15",
-   "preco": 1234.21,
-   "taxa": 7.28
+   "preco": 1225.1,
+   "taxa": 7.33
   },
   {
    "nome": "Tesouro IGPM+ com Juros Semestrais 2031",
    "tipo": "Tesouro IGPM+ com Juros Semestrais",
    "vencimento": "2031-01-01",
-   "preco": 8235.25,
-   "taxa": 7.69
+   "preco": 8240.27,
+   "taxa": 7.71
   },
   {
    "nome": "Tesouro IPCA+ 2029",
    "tipo": "Tesouro IPCA+",
    "vencimento": "2029-05-15",
-   "preco": 4086.43,
-   "taxa": 7.04
+   "preco": 4095.44,
+   "taxa": 7.01
   },
   {
    "nome": "Tesouro IPCA+ 2032",
    "tipo": "Tesouro IPCA+",
    "vencimento": "2032-08-15",
-   "preco": 3197.12,
-   "taxa": 7.51
+   "preco": 3207.18,
+   "taxa": 7.48
   },
   {
    "nome": "Tesouro IPCA+ 2035",
    "tipo": "Tesouro IPCA+",
    "vencimento": "2035-05-15",
-   "preco": 2629.19,
-   "taxa": 7.49
+   "preco": 2631.3,
+   "taxa": 7.5
   },
   {
    "nome": "Tesouro IPCA+ 2040",
    "tipo": "Tesouro IPCA+",
    "vencimento": "2040-08-15",
-   "preco": 1835.97,
-   "taxa": 7.34
+   "preco": 1829.57,
+   "taxa": 7.38
   },
   {
    "nome": "Tesouro IPCA+ 2045",
    "tipo": "Tesouro IPCA+",
    "vencimento": "2045-05-15",
-   "preco": 1328.63,
-   "taxa": 7.28
+   "preco": 1319.43,
+   "taxa": 7.33
   },
   {
    "nome": "Tesouro IPCA+ 2050",
    "tipo": "Tesouro IPCA+",
    "vencimento": "2050-08-15",
-   "preco": 920.77,
-   "taxa": 7.28
+   "preco": 912.17,
+   "taxa": 7.33
   },
   {
    "nome": "Tesouro IPCA+ com Juros Semestrais 2030",
    "tipo": "Tesouro IPCA+ com Juros Semestrais",
    "vencimento": "2030-08-15",
-   "preco": 4733.4,
-   "taxa": 7.2
+   "preco": 4745.04,
+   "taxa": 7.17
   },
   {
    "nome": "Tesouro IPCA+ com Juros Semestrais 2032",
    "tipo": "Tesouro IPCA+ com Juros Semestrais",
    "vencimento": "2032-08-15",
-   "preco": 4602.87,
-   "taxa": 7.45
+   "preco": 4616.19,
+   "taxa": 7.42
   },
   {
    "nome": "Tesouro IPCA+ com Juros Semestrais 2035",
    "tipo": "Tesouro IPCA+ com Juros Semestrais",
    "vencimento": "2035-05-15",
-   "preco": 4427.57,
+   "preco": 4434.54,
    "taxa": 7.45
   },
   {
    "nome": "Tesouro IPCA+ com Juros Semestrais 2037",
    "tipo": "Tesouro IPCA+ com Juros Semestrais",
    "vencimento": "2037-05-15",
-   "preco": 4368.05,
-   "taxa": 7.43
+   "preco": 4365.59,
+   "taxa": 7.46
   },
   {
    "nome": "Tesouro IPCA+ com Juros Semestrais 2040",
    "tipo": "Tesouro IPCA+ com Juros Semestrais",
    "vencimento": "2040-08-15",
-   "preco": 4377.97,
-   "taxa": 7.35
+   "preco": 4373.82,
+   "taxa": 7.38
   },
   {
    "nome": "Tesouro IPCA+ com Juros Semestrais 2045",
    "tipo": "Tesouro IPCA+ com Juros Semestrais",
    "vencimento": "2045-05-15",
-   "preco": 4234.02,
-   "taxa": 7.31
+   "preco": 4223.64,
+   "taxa": 7.35
   },
   {
    "nome": "Tesouro IPCA+ com Juros Semestrais 2050",
    "tipo": "Tesouro IPCA+ com Juros Semestrais",
    "vencimento": "2050-08-15",
-   "preco": 4234.28,
-   "taxa": 7.31
+   "preco": 4222.27,
+   "taxa": 7.35
   },
   {
    "nome": "Tesouro IPCA+ com Juros Semestrais 2055",
    "tipo": "Tesouro IPCA+ com Juros Semestrais",
    "vencimento": "2055-05-15",
-   "preco": 4139.59,
-   "taxa": 7.27
+   "preco": 4121.41,
+   "taxa": 7.32
   },
   {
    "nome": "Tesouro IPCA+ com Juros Semestrais 2060",
    "tipo": "Tesouro IPCA+ com Juros Semestrais",
    "vencimento": "2060-08-15",
-   "preco": 4160.05,
-   "taxa": 7.3
+   "preco": 4146.25,
+   "taxa": 7.34
   },
   {
    "nome": "Tesouro Prefixado 2027",
    "tipo": "Tesouro Prefixado",
    "vencimento": "2027-01-01",
-   "preco": 996.96,
+   "preco": 997.97,
    "taxa": 13.6
   },
   {
    "nome": "Tesouro Prefixado 2028",
    "tipo": "Tesouro Prefixado",
    "vencimento": "2028-01-01",
-   "preco": 877.58,
-   "taxa": 13.66
+   "preco": 878.94,
+   "taxa": 13.6
   },
   {
    "nome": "Tesouro Prefixado 2029",
    "tipo": "Tesouro Prefixado",
    "vencimento": "2029-01-01",
-   "preco": 774.64,
-   "taxa": 13.59
+   "preco": 775.96,
+   "taxa": 13.55
   },
   {
    "nome": "Tesouro Prefixado 2031",
    "tipo": "Tesouro Prefixado",
    "vencimento": "2031-01-01",
-   "preco": 596.65,
-   "taxa": 13.81
+   "preco": 596.64,
+   "taxa": 13.84
   },
   {
    "nome": "Tesouro Prefixado 2032",
    "tipo": "Tesouro Prefixado",
    "vencimento": "2032-01-01",
-   "preco": 521.96,
-   "taxa": 13.91
+   "preco": 521.13,
+   "taxa": 13.97
   },
   {
    "nome": "Tesouro Prefixado com Juros Semestrais 2027",
    "tipo": "Tesouro Prefixado com Juros Semestrais",
    "vencimento": "2027-01-01",
-   "preco": 1045.59,
-   "taxa": 13.78
+   "preco": 1046.66,
+   "taxa": 13.79
   },
   {
    "nome": "Tesouro Prefixado com Juros Semestrais 2029",
    "tipo": "Tesouro Prefixado com Juros Semestrais",
    "vencimento": "2029-01-01",
-   "preco": 991.81,
-   "taxa": 13.47
+   "preco": 993.27,
+   "taxa": 13.44
   },
   {
    "nome": "Tesouro Prefixado com Juros Semestrais 2031",
    "tipo": "Tesouro Prefixado com Juros Semestrais",
    "vencimento": "2031-01-01",
-   "preco": 941.35,
-   "taxa": 13.77
+   "preco": 941.78,
+   "taxa": 13.79
   },
   {
    "nome": "Tesouro Prefixado com Juros Semestrais 2033",
    "tipo": "Tesouro Prefixado com Juros Semestrais",
    "vencimento": "2033-01-01",
-   "preco": 897.93,
-   "taxa": 13.98
+   "preco": 897.17,
+   "taxa": 14.03
   },
   {
    "nome": "Tesouro Prefixado com Juros Semestrais 2035",
    "tipo": "Tesouro Prefixado com Juros Semestrais",
    "vencimento": "2035-01-01",
-   "preco": 867.74,
-   "taxa": 14.03
+   "preco": 865.91,
+   "taxa": 14.1
   },
   {
    "nome": "Tesouro Prefixado com Juros Semestrais 2037",
    "tipo": "Tesouro Prefixado com Juros Semestrais",
    "vencimento": "2037-01-01",
-   "preco": 845.37,
-   "taxa": 14.03
+   "preco": 842.83,
+   "taxa": 14.11
   },
   {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2030",
    "tipo": "Tesouro Renda+ Aposentadoria Extra",
    "vencimento": "2049-12-15",
-   "preco": 2078.2,
-   "taxa": 7.36
+   "preco": 2075.27,
+   "taxa": 7.39
   },
   {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2035",
    "tipo": "Tesouro Renda+ Aposentadoria Extra",
    "vencimento": "2054-12-15",
-   "preco": 1468.71,
-   "taxa": 7.32
+   "preco": 1460.34,
+   "taxa": 7.37
   },
   {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2040",
    "tipo": "Tesouro Renda+ Aposentadoria Extra",
    "vencimento": "2059-12-15",
-   "preco": 1043.78,
-   "taxa": 7.27
+   "preco": 1033.43,
+   "taxa": 7.33
   },
   {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2045",
    "tipo": "Tesouro Renda+ Aposentadoria Extra",
    "vencimento": "2064-12-15",
-   "preco": 738.32,
-   "taxa": 7.26
+   "preco": 728.97,
+   "taxa": 7.32
   },
   {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2050",
    "tipo": "Tesouro Renda+ Aposentadoria Extra",
    "vencimento": "2069-12-15",
-   "preco": 521.17,
-   "taxa": 7.26
+   "preco": 514.6,
+   "taxa": 7.31
   },
   {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2055",
    "tipo": "Tesouro Renda+ Aposentadoria Extra",
    "vencimento": "2074-12-15",
-   "preco": 366.66,
-   "taxa": 7.27
+   "preco": 361.2,
+   "taxa": 7.32
   },
   {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2060",
    "tipo": "Tesouro Renda+ Aposentadoria Extra",
    "vencimento": "2079-12-15",
-   "preco": 256.72,
-   "taxa": 7.29
+   "preco": 253.27,
+   "taxa": 7.33
   },
   {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2065",
    "tipo": "Tesouro Renda+ Aposentadoria Extra",
    "vencimento": "2084-12-15",
-   "preco": 180.97,
-   "taxa": 7.29
+   "preco": 178.2,
+   "taxa": 7.33
   },
   {
    "nome": "Tesouro Selic 2027",
    "tipo": "Tesouro Selic",
    "vencimento": "2027-03-01",
-   "preco": 20570.9,
+   "preco": 20591.88,
    "taxa": 0.08
   },
   {
    "nome": "Tesouro Selic 2028",
    "tipo": "Tesouro Selic",
    "vencimento": "2028-03-01",
-   "preco": 20560.39,
-   "taxa": 0.05
+   "preco": 20580.95,
+   "taxa": 0.06
   },
   {
    "nome": "Tesouro Selic 2029",
    "tipo": "Tesouro Selic",
    "vencimento": "2029-03-01",
-   "preco": 20544.17,
+   "preco": 20564.84,
    "taxa": 0.07
   },
   {
    "nome": "Tesouro Selic 2031",
    "tipo": "Tesouro Selic",
    "vencimento": "2031-03-01",
-   "preco": 20473.81,
+   "preco": 20494.47,
    "taxa": 0.12
   }
  ],
